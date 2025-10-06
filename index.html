@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todo list with image</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="heading">
+        <h1>A Products Admin Portal</h1>
+
+    </div>
+    <div class="container">
+     <div class="form-section">
+        <h2>Product</h2>
+        <input type="file" id="pdtimg" accept="image/*">
+        <input type="text" id="pdtname" placeholder="product name">
+        <textarea id="pdtdetails" placeholder="product details"></textarea>
+        <input type="number" id="pdtprice" placeholder="product price">
+        <button onclick="addProduct()">Add Product</button>
+     </div>
+
+     <div class="list-section">
+        <h2>Product list</h2>
+        <div id="productList"></div>
+     </div>
+    </div>
+
+
+
+    <script src="app.js"></script>
+</body>
+</html>

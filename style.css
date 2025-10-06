@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+    /* display: flex; */
+    justify-content: center;
+    background: plum;
+}
+.heading h1 {
+    text-align: center;
+    font-weight: bold;
+    display: grid;
+    top: 12px;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+    width: 90%;
+    max-width: 1000px;
+    background: white;
+    justify-content: space-between;
+    box-shadow: 0 0 10px 0 #ddd;
+    margin-left: 30px;
+    padding: 20px;
+}
+.form-section {
+    flex: 1;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    
+
+}
+.form-section h2 {
+    margin-bottom: 15px;
+}
+.form-section input, .form-section textarea, .form-section button {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.form-section button {
+    background: azure;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+.form-section button:hover {
+    /* transform: scale(1.1); */
+    background: lightblue;
+}
+.list-section {
+    flex: 2;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+.list-section h2{
+    margin-bottom: 15px;
+}
+.product-card {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    border-bottom: 1px solid #eee;
+    padding: 10px 0;
+}
+.product-card image {
+    width: 20px;
+    height: 20px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+.product-info {
+    flex: 1;
+}
+.product-info h3 {
+    margin: 0;
+    font-size: 18px;
+    color:#333;
+}
+.product-info p {
+    margin: 5px 0;
+    color: #555;
+}
+.price {
+    font-weight: bold;
+    color: #007bff;
+}
+.delete-btn {
+    background: #dc3545;
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.delete-btn:hover {
+    background: #c82333;
+}
